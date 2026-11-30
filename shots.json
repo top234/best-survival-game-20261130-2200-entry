@@ -1,0 +1,8 @@
+{
+  "screenshots": [
+    { "file": "1-play.jpg", "shot": "day", "description": "Daytime: Wren chopping a pine, berry bush and stone nearby, full HUD, one wolf far at the frame edge" },
+    { "file": "2-night.jpg", "shot": "night", "description": "Night: campfire blazing, Wren with a lit torch, one wolf lunging with a telegraph, low hunger on the HUD" },
+    { "file": "3-build.jpg", "shot": "build", "description": "Daytime camp: campfire, shelter and spikes built, full inventory counts, Wren standing in the middle of camp" },
+    { "file": "4-title.jpg", "shot": "title", "description": "Title screen: big ASHENVALE title, valley vista, start prompt, best days survived" }
+  ]
+}
